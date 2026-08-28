@@ -4,7 +4,7 @@
   <name>rokey</name>
   <version>1.0.0</version>
   <description>HOME-CRAFT LEGO assembly controller for Doosan M0609</description>
-  <maintainer email="cksgur1000@gmail.com">Chan Hyeok Kim</maintainer>
+  <maintainer email="Chan-Hyeok-Kim-git@users.noreply.github.com">Chan Hyeok Kim</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>

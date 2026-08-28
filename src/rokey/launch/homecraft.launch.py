@@ -1,12 +1,14 @@
 from launch import LaunchDescription
-from launch.actions import IncludeLaunchDescription, LogInfo, TimerAction
+from launch.actions import DeclareLaunchArgument, IncludeLaunchDescription, LogInfo, TimerAction
 from launch.launch_description_sources import PythonLaunchDescriptionSource
-from launch.substitutions import PathJoinSubstitution
+from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 from launch_ros.actions import Node
 from launch_ros.substitutions import FindPackageShare
 
 
 def generate_launch_description():
+    robot_host = LaunchConfiguration("robot_host")
+
     robot_bringup = IncludeLaunchDescription(
         PythonLaunchDescriptionSource(
             PathJoinSubstitution(
@@ -15,7 +17,7 @@ def generate_launch_description():
         ),
         launch_arguments={
             "mode": "real",
-            "host": "192.168.1.100",
+            "host": robot_host,
             "port": "12345",
             "model": "m0609",
         }.items(),
@@ -40,4 +42,11 @@ def generate_launch_description():
         ],
     )
 
-    return LaunchDescription([robot_bringup, application_nodes])
+    return LaunchDescription([
+        DeclareLaunchArgument(
+            "robot_host",
+            description="IP address of the Doosan robot controller",
+        ),
+        robot_bringup,
+        application_nodes,
+    ])

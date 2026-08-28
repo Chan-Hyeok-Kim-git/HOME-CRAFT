@@ -121,7 +121,7 @@ source install/setup.bash
 전체 시스템은 다음 명령으로 실행합니다.
 
 ```bash
-ros2 launch rokey homecraft.launch.py
+ros2 launch rokey homecraft.launch.py robot_host:=<ROBOT_IP>
 ```
 
 웹 서버와 로봇 제어 노드만 별도로 실행하려면 다음 명령을 사용합니다.

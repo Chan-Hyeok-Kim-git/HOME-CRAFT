@@ -4,7 +4,7 @@
   <name>lego_cad_web</name>
   <version>1.0.0</version>
   <description>Browser-based LEGO CAD and ROS 2 center-coordinate publisher</description>
-  <maintainer email="cksgur1000@gmail.com">HOME-CRAFT Team</maintainer>
+  <maintainer email="Chan-Hyeok-Kim-git@users.noreply.github.com">HOME-CRAFT Team</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>ament_python</buildtool_depend>

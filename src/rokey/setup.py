@@ -18,7 +18,7 @@ setup(
     install_requires=["setuptools"],
     zip_safe=True,
     maintainer="Chan Hyeok Kim",
-    maintainer_email="cksgur1000@gmail.com",
+    maintainer_email="Chan-Hyeok-Kim-git@users.noreply.github.com",
     description="ROS 2 controller for HOME-CRAFT LEGO assembly",
     license="MIT",
     entry_points={

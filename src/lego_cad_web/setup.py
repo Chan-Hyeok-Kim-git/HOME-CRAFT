@@ -28,7 +28,7 @@ setup(
     install_requires=["setuptools"],
     zip_safe=True,
     maintainer="HOME-CRAFT Team",
-    maintainer_email="cksgur1000@gmail.com",
+    maintainer_email="Chan-Hyeok-Kim-git@users.noreply.github.com",
     description="Browser-based LEGO CAD and ROS 2 center-coordinate publisher",
     license="MIT",
     entry_points={
