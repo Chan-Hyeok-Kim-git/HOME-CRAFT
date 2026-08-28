@@ -20,7 +20,7 @@ USER_COORD = 102
 
 def main(args=None):
     rclpy.init(args=args)
-    node = rclpy.create_node("rokey_move", namespace=ROBOT_ID)
+    node = rclpy.create_node("lego_build_controller", namespace=ROBOT_ID)
     #현재 배치할 블록 발신할 퍼블리셔 생성
     pub_block = node.create_publisher(String, '/current_block_status', 10)
     DR_init.__dsr__node = node

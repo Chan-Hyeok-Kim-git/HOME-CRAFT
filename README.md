@@ -19,7 +19,7 @@ HOME-CRAFT는 사용자가 웹 기반 3D CAD에서 블록 구조를 설계하면
 Browser 3D CAD
     │  출력하기
     ▼
-lego_cad_web ── /centers (std_msgs/String, JSON) ──▶ rokey controller
+lego_cad_web ── /centers (std_msgs/String, JSON) ──▶ lego_build controller
                                                         │
                                                         ├─ 9-point calibration
                                                         ├─ placement history
@@ -78,9 +78,9 @@ HOME-CRAFT/
 ├── LICENSE
 ├── src/
 │   ├── lego_cad_web/          # Three.js 웹 CAD + /centers 발행 ROS 2 패키지
-│   └── rokey/                 # M0609 조립 제어 ROS 2 패키지
+│   └── lego_build/            # M0609 조립 제어 ROS 2 패키지
 │       ├── launch/
-│       └── rokey/homecraft_controller.py
+│       └── lego_build/homecraft_controller.py
 └── docs/
     ├── development-history.md
     ├── source-selection.md
@@ -109,10 +109,10 @@ cd ~/homecraft_ws/src
 git clone <repository-url> HOME-CRAFT
 
 cp -r HOME-CRAFT/src/lego_cad_web .
-cp -r HOME-CRAFT/src/rokey .
+cp -r HOME-CRAFT/src/lego_build .
 
 cd ~/homecraft_ws
-colcon build --symlink-install --packages-select lego_cad_web rokey
+colcon build --symlink-install --packages-select lego_cad_web lego_build
 source install/setup.bash
 ```
 
@@ -121,14 +121,14 @@ source install/setup.bash
 전체 시스템은 다음 명령으로 실행합니다.
 
 ```bash
-ros2 launch rokey homecraft.launch.py robot_host:=<ROBOT_IP>
+ros2 launch lego_build homecraft.launch.py robot_host:=<ROBOT_IP>
 ```
 
 웹 서버와 로봇 제어 노드만 별도로 실행하려면 다음 명령을 사용합니다.
 
 ```bash
 ros2 run lego_cad_web lego_cad_web
-ros2 run rokey homecraft_controller
+ros2 run lego_build homecraft_controller
 ```
 
 브라우저에서 `http://localhost:8080`에 접속해 설계한 뒤 **출력하기**를 누릅니다. 같은 네트워크에서는 `http://<PC_IP>:8080`으로 접속할 수 있습니다.

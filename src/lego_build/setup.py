@@ -4,7 +4,7 @@ from glob import glob
 from setuptools import find_packages, setup
 
 
-package_name = "rokey"
+package_name = "lego_build"
 
 setup(
     name=package_name,
@@ -23,7 +23,7 @@ setup(
     license="MIT",
     entry_points={
         "console_scripts": [
-            "homecraft_controller = rokey.homecraft_controller:main",
+            "homecraft_controller = lego_build.homecraft_controller:main",
         ],
     },
 )

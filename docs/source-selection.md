@@ -13,7 +13,7 @@
 
 | 새 저장소 경로 | 기준 자료 | 선정 이유 |
 |---|---|---|
-| `src/rokey/rokey/homecraft_controller.py` | 로컬 `homecraft_5th_day_final.py` / `9points_blocks_corner.py` | 두 로컬 파일의 SHA-256이 동일하며, 기존 GitHub의 최종 0.9 제어 로직보다 이후 조정된 완성본 |
+| `src/lego_build/lego_build/homecraft_controller.py` | 로컬 `homecraft_5th_day_final.py` / `9points_blocks_corner.py` | 두 로컬 파일의 SHA-256이 동일하며, 기존 GitHub의 최종 0.9 제어 로직보다 이후 조정된 완성본 |
 | `src/lego_cad_web/` | `lego_cad_web_named_save_v2.zip` | 웹 CAD, 저장·불러오기, `/centers` 발행이 한 ROS 2 패키지에 포함된 최종 자료 |
 | `docs/assets/` | 기존 GitHub `JM` 브랜치 | README에 사용된 시스템 아키텍처와 플로우차트 원본 |
 

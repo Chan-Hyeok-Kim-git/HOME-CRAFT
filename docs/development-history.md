@@ -12,4 +12,4 @@ HOME-CRAFT의 최종 코드는 한 번에 완성되지 않았습니다. 실제 �
 | 닫힌 코너 | X/Y가 모두 막힌 위치에 직접 삽입 불가 | 대각선 가착 후 X축·Y축 순차 밀기 적용 |
 | 최종 튜닝 | 코너 진입 거리와 힘이 부족하거나 마지막 가압이 과함 | 거리 32→36 mm, 힘 8→10 N, 시간 1.2→2.0 s, 최종 가압 25→20 N |
 
-최종 실행본은 `src/rokey/rokey/homecraft_controller.py`입니다.
+최종 실행본은 `src/lego_build/lego_build/homecraft_controller.py`입니다.

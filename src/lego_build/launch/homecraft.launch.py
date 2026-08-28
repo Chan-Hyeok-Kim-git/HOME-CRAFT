@@ -34,7 +34,7 @@ def generate_launch_description():
                 output="screen",
             ),
             Node(
-                package="rokey",
+                package="lego_build",
                 executable="homecraft_controller",
                 name="homecraft_controller",
                 output="screen",

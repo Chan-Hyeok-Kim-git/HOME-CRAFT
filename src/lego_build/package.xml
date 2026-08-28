@@ -1,7 +1,7 @@
 <?xml version="1.0"?>
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
-  <name>rokey</name>
+  <name>lego_build</name>
   <version>1.0.0</version>
   <description>HOME-CRAFT LEGO assembly controller for Doosan M0609</description>
   <maintainer email="Chan-Hyeok-Kim-git@users.noreply.github.com">Chan Hyeok Kim</maintainer>
